@@ -1,0 +1,19 @@
+{
+    "name": "Kitten #1",
+    "description": "A mischievous kitten NFT.",
+    "image": "https://indigo-implicit-trout-247.mypinata.cloud/ipfs/bafybeibvo67txnbhju324fol46ayd4srcza5oo457luq3ravwue3npgwvu",
+    "attributes": [
+        {
+            "trait_type": "Breed",
+            "value": "Persian"
+        },
+        {
+            "trait_type": "Mood",
+            "value": "Playful"
+        },
+        {
+            "trait_type": "Cuteness",
+            "value": 97
+        }
+    ]
+}

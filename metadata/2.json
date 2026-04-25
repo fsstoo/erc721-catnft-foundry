@@ -1,0 +1,19 @@
+{
+    "name": "Kitten #2",
+    "description": "A lazy kitten NFT.",
+    "image": "https://indigo-implicit-trout-247.mypinata.cloud/ipfs/bafybeidsqivah42qzft5zgm6v7pzp2kxoklu55aufasvojd27t7kchxcui",
+    "attributes": [
+        {
+            "trait_type": "Breed",
+            "value": "British Shorthair"
+        },
+        {
+            "trait_type": "Mood",
+            "value": "Lazy"
+        },
+        {
+            "trait_type": "Cuteness",
+            "value": 92
+        }
+    ]
+}

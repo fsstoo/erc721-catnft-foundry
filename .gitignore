@@ -1,0 +1,28 @@
+# Compiler output
+cache/
+out/
+
+# Dependencies
+lib/
+
+# Environment variables
+.env
+
+# Broadcast logs
+broadcast/
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Gas reports
+*.gas-snapshot
+
+# Docs (optional)
+docs/
+
+# OS files
+.DS_Store
+Thumbs.db
