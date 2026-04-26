@@ -10,9 +10,7 @@ contract CatNftInvariant is StdInvariant, Test {
     Handler handler;
 
     function setUp() public {
-        catNft = new CatNft(
-            "https://indigo-implicit-trout-247.mypinata.cloud/ipfs/bafybeigq6bnv7kr2ir27vvdh5ee63wf3k3eallb5eoamiec6ejjgxzqplu/"
-        );
+        catNft = new CatNft("ipfs://bafybeigp5fadkdg7r2ui3lq5svboss3ho4xqj4422jugxlnzcbjaj62spu/");
 
         handler = new Handler(catNft);
 

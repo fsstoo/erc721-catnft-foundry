@@ -9,8 +9,7 @@ contract CatNftTest is Test {
 
     address USER = makeAddr("user");
     address USER2 = makeAddr("user2");
-    string BASE_URI =
-        "https://indigo-implicit-trout-247.mypinata.cloud/ipfs/bafybeigq6bnv7kr2ir27vvdh5ee63wf3k3eallb5eoamiec6ejjgxzqplu/";
+    string BASE_URI = "ipfs://bafybeigp5fadkdg7r2ui3lq5svboss3ho4xqj4422jugxlnzcbjaj62spu/";
 
     // WARNING: if storage layout changes, update this slot
     uint256 private constant TOKEN_COUNTER_SLOT = 7;

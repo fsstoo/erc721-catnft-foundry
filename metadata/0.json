@@ -1,7 +1,7 @@
 {
     "name": "Kitten #0",
     "description": "A cute kitten NFT",
-    "image": "https://indigo-implicit-trout-247.mypinata.cloud/ipfs/bafybeidbfalnxxu2wffw7ee7hhrrn3zuogl4jtia4ptgmmrvjbbuehiujy",
+    "image": "ipfs://bafybeihwkjyh74f7rje36pvy7aq5xtiuc5czbjtlcowvb2koeoooeu6jce/cat0.png",
     "attributes": [
         {
             "trait_type": "Breed",
